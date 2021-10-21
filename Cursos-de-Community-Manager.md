@@ -1,0 +1,1 @@
+[cursos de community manager](https://2immarketing.com/cursos-de-community-manager/)
